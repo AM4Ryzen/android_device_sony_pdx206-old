@@ -40,4 +40,3 @@ TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
 # Inherit from the proprietary version
 -include vendor/sony/pdx206/BoardConfigVendor.mk
 
-BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
