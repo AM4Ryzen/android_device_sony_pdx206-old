@@ -77,19 +77,4 @@
          rates are available from hardware composer. Only has an effect if the value is
          non-zero. -->
     <integer name="config_defaultPeakRefreshRate">120</integer>
-
-    <!-- The panel's 60 Hz and 120 Hz modes use different gamma curves, so brightness visibly
-         shifts when switching between them, most at the dark end. Stay at 60 Hz at low
-         brightness, as LineageOS does for pdx206 (9e53dde94d). The threshold is the 0-255
-         brightness setting: 6 is about 24% on the slider. An ambient threshold of -1 means the
-         light sensor is ignored. -->
-    <integer-array name="config_brightnessThresholdsOfPeakRefreshRate">
-        <item>6</item>
-    </integer-array>
-    <integer-array name="config_ambientThresholdsOfPeakRefreshRate">
-        <item>-1</item>
-    </integer-array>
-
-    <!-- Refresh rate used inside the low-brightness zone defined above. -->
-    <integer name="config_defaultRefreshRateInZone">60</integer>
 </resources>
